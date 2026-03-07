@@ -1,9 +1,9 @@
-/* You can add global styles to this file, and also import other style files */
 @import 'assets/scss/airbnb-fonts';
 @import 'assets/scss/airbnb-variables';
-@import 'assets/scss/lara-light/blue/theme';
-@import 'primeng/resources/primeng';
+
+// @import '@primeng/themes/lara-light-red';
 @import 'primeflex/primeflex';
+@import 'primeicons/primeicons.css';
 
 /* Order */
 @layer reset, primeng;
